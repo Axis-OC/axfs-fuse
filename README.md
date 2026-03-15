@@ -2,7 +2,7 @@
 
 A cross-platform FUSE driver and reusable C library for mounting **AXFS v2**
 filesystem images as native drives. Designed for
-[AxisOS](https://github.com/user/axis-os) disk images from
+[AxisOS](https://github.com/Axis-OC/axis-os) disk images from
 [OpenComputers](https://ocdoc.cil.li/), but works with any AXFS v2 volume.
 
 Transparently handles **GZIP-compressed** OpenComputers drive images,
